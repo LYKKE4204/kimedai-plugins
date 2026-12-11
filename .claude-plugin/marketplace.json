@@ -1,0 +1,12 @@
+{
+  "name": "kimedai-plugins",
+  "description": "kimedai(決定台帳MCP)を Claude Code / Cowork に導入するプラグイン",
+  "owner": { "name": "LYKKE Inc." },
+  "plugins": [
+    {
+      "name": "kimedai",
+      "source": "./plugins/kimedai",
+      "description": "決定台帳 kimedai に接続し、会話の最初に台帳を読み、却下済みの案を確認し、決定を記録する"
+    }
+  ]
+}

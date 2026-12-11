@@ -1,0 +1,9 @@
+{
+  "name": "kimedai",
+  "displayName": "kimedai 決定台帳",
+  "version": "0.1.0",
+  "description": "決定台帳 kimedai(MCP)への接続と、台帳を読む・却下済みを確認する・決定を記録する手順をまとめたプラグイン",
+  "author": { "name": "LYKKE Inc." },
+  "homepage": "https://mcp.kimedai.com/guide",
+  "keywords": ["ledger", "decisions", "mcp"]
+}

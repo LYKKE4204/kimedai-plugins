@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kimedai": {
+      "type": "http",
+      "url": "https://mcp.kimedai.com/api/mcp"
+    }
+  }
+}
